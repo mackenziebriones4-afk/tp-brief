@@ -1,48 +1,59 @@
 {
  "weeks": [
   "16 Nov",
-  "23 Nov"
+  "23 Nov",
+  "30 Nov"
  ],
  "tk": {
   "İstanbul": [
    68,
+   83,
    83
   ],
   "Ankara": [
+   80,
    80,
    80
   ],
   "İzmir": [
    70,
+   80,
    80
   ],
   "Bursa": [
    70,
+   80,
    80
   ],
   "Antalya": [
    80,
+   68,
    68
   ]
  },
  "ph": {
   "Manila": [
    68,
-   68
+   68,
+   80
   ],
   "Cebu City": [
+   80,
    80,
    80
   ],
   "Davao City": [
    80,
+   80,
    80
   ],
   "Baguio": [
    68,
+   68,
    68
   ],
   "Iloilo City": [
+   80,
    80,
    80
   ]
