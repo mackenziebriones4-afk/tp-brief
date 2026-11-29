@@ -1,0 +1,432 @@
+{
+ "id": "2026-W49",
+ "week_start": "2026-11-30",
+ "label": "30 Nov",
+ "generated": "2026-11-30T06:44+08:00",
+ "window": "Nov 23 to Nov 30, 2026",
+ "thin_week": false,
+ "health": {
+  "tk": 72,
+  "ph": 76
+ },
+ "counts": {
+  "category": {
+   "AI": 3,
+   "Cloud": 5,
+   "Cyber": 9
+  },
+  "type": {
+   "incident": 8,
+   "release": 1,
+   "trend": 8
+  },
+  "niche": 5,
+  "mainstream": 12
+ },
+ "topics": {
+  "Data breaches": 1,
+  "Cyber regulation": 1,
+  "Cyber skills": 1,
+  "Ransomware": 1,
+  "AI-driven attacks": 3,
+  "Sovereign AI cloud": 1,
+  "Cloud breaches": 1,
+  "Developer supply chain": 2,
+  "Edge and VPN exploits": 1,
+  "Web app exploits": 1,
+  "IoT cloud privacy": 1,
+  "Niche malware": 1,
+  "Cloud outages": 1,
+  "Frontier model releases": 1
+ },
+ "items": [
+  {
+   "id": "w49-01",
+   "key": "kvkk-11-breach-notices-nov25",
+   "title": "Türkiye's data regulator publishes 11 breach notices covering about 912,000 people",
+   "category": "Cyber",
+   "type": "incident",
+   "niche": 3,
+   "region": "TK",
+   "topic": "Data breaches",
+   "severity": 3,
+   "why": "Credit consultancy CRM access, stolen card data and three tourism or transport ransomware cases. A local, concrete story.",
+   "when": "Nov 25",
+   "sources": [
+    {
+     "name": "Memurlar.Net",
+     "url": "https://www.memurlar.net/haber/1185259/kvkk-11-kurulus-icin-veri-ihlali-bildirimi-yayimladi.html",
+     "tier": "outlet",
+     "read": "full page"
+    }
+   ],
+   "conf": 45,
+   "fakish": false
+  },
+  {
+   "id": "w49-02",
+   "key": "tr-cyber-resilience-draft-audit-powers",
+   "title": "Türkiye's draft cyber rules draw questions over audit access to source code and systems",
+   "category": "Cyber",
+   "type": "trend",
+   "niche": 4,
+   "region": "TK",
+   "topic": "Cyber regulation",
+   "why": "Interview with a lawyer on limits of state audit powers, data localisation and foreign cloud. Drafts are not in force.",
+   "when": "Nov 26",
+   "sources": [
+    {
+     "name": "Turk-internet (interview)",
+     "url": "https://turk-internet.com/mehmet-ali-koksal-devletin-kritik-altyapiyi-denetlemesi-mesrudur-ancak-sinirlari-yazilmamis/",
+     "tier": "outlet",
+     "read": "full page"
+    }
+   ],
+   "conf": 45,
+   "fakish": false
+  },
+  {
+   "id": "w49-03",
+   "key": "vodafone-itu-cyber-academy",
+   "title": "Vodafone Business and Istanbul Technical University open a Cybersecurity Academy",
+   "category": "Cyber",
+   "type": "trend",
+   "niche": 3,
+   "region": "TK",
+   "topic": "Cyber skills",
+   "why": "Local skills story. Only the headline was read, so details are unconfirmed.",
+   "when": "Nov 28",
+   "sources": [
+    {
+     "name": "Turk-internet (homepage listing)",
+     "url": "https://turk-internet.com/",
+     "tier": "weak",
+     "read": "headline only"
+    }
+   ],
+   "conf": 30,
+   "fakish": false
+  },
+  {
+   "id": "w49-04",
+   "key": "ph-ransomware-doubles-cyble-2026",
+   "title": "Cyble: ransomware attacks on Philippine organisations reach 42 in 2026, up from 17",
+   "category": "Cyber",
+   "type": "trend",
+   "niche": 3,
+   "region": "PH",
+   "topic": "Ransomware",
+   "why": "Hard local numbers: banking and insurance hit most, Qilin leads. Good PH explainer hook.",
+   "when": "Nov 27",
+   "sources": [
+    {
+     "name": "Cybersecurity Asia",
+     "url": "https://cybersecurityasia.net/cyble-ransomware-attacks-philippines-rise/",
+     "tier": "outlet",
+     "read": "full page"
+    }
+   ],
+   "conf": 45,
+   "fakish": false
+  },
+  {
+   "id": "w49-05",
+   "key": "ph-fortinet-holiday-ai-phishing",
+   "title": "Fortinet warns Philippine firms of AI phishing; 93% surveyed reported a breach in a year",
+   "category": "Cyber",
+   "type": "trend",
+   "niche": 2,
+   "region": "PH",
+   "topic": "AI-driven attacks",
+   "why": "Holiday-season scam angle. Figures come from a vendor survey.",
+   "when": "Nov 24-28",
+   "sources": [
+    {
+     "name": "Daily Tribune",
+     "url": "https://tribune.net.ph/2026/11/27/93-of-companies-hit-by-security-breaches",
+     "tier": "outlet",
+     "read": "full page"
+    }
+   ],
+   "conf": 45,
+   "fakish": false
+  },
+  {
+   "id": "w49-06",
+   "key": "us-si-sovereign-cloud-philippines",
+   "title": "US plans 'Super Intelligence' sovereign cloud for the Philippines, with defence contracts",
+   "category": "Cloud",
+   "type": "trend",
+   "niche": 3,
+   "region": "PH",
+   "topic": "Sovereign AI cloud",
+   "why": "AI and defence cloud come to PH. Several deals are intentions, not signed contracts.",
+   "when": "Nov 23",
+   "sources": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/si-exports-program-philippines-malaysia-sovereign-cloud-brunei-vertiv",
+     "tier": "outlet",
+     "read": "full page"
+    }
+   ],
+   "conf": 45,
+   "fakish": false
+  },
+  {
+   "id": "w49-07",
+   "key": "usaf-cloud-one-breach",
+   "title": "Hackers reportedly breach the US Air Force's Cloud One platform",
+   "category": "Cloud",
+   "type": "incident",
+   "niche": 3,
+   "region": "Global",
+   "topic": "Cloud breaches",
+   "severity": 2,
+   "why": "Control-plane access reported by Reuters via anonymous sources; scope unknown. Explains what a control plane is.",
+   "when": "Nov 27",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/204136/security/air-force-cloud-one-breach-updates-blocked-migration-paused-scope-unknown.html",
+     "tier": "outlet",
+     "read": "full page"
+    }
+   ],
+   "conf": 45,
+   "fakish": false
+  },
+  {
+   "id": "w49-08",
+   "key": "sap-github-token-theft-project-granite",
+   "title": "SAP confirms security incident; reports say stolen tokens altered GitHub source code",
+   "category": "Cyber",
+   "type": "incident",
+   "niche": 3,
+   "region": "Global",
+   "topic": "Developer supply chain",
+   "severity": 2,
+   "why": "Token theft reaching source code. SAP reports no evidence of customer data access; AI use unconfirmed.",
+   "when": "Nov 27",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/204121/data-breach/sap-security-incident-stolen-tokens-raise-supply-chain-concerns.html",
+     "tier": "outlet",
+     "read": "full page"
+    }
+   ],
+   "conf": 45,
+   "fakish": false
+  },
+  {
+   "id": "w49-09",
+   "key": "1password-github-account-breach",
+   "title": "1Password: attacker used an employee's GitHub account and copied customer names and emails",
+   "category": "Cyber",
+   "type": "incident",
+   "niche": 2,
+   "region": "Global",
+   "topic": "Developer supply chain",
+   "severity": 2,
+   "why": "A password manager hit through a developer account. Vaults were not affected, per 1Password.",
+   "when": "Nov 25-26",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/204031/cyber-crime/1password-hacked-customer-names-and-emails-copied-vaults-untouched.html",
+     "tier": "outlet",
+     "read": "full page"
+    }
+   ],
+   "conf": 45,
+   "fakish": false
+  },
+  {
+   "id": "w49-10",
+   "key": "swiss-ncsc-first-ai-agent-attacks",
+   "title": "Switzerland reports its first AI-agent cyberattacks, including on critical infrastructure",
+   "category": "AI",
+   "type": "incident",
+   "niche": 3,
+   "region": "Global",
+   "topic": "AI-driven attacks",
+   "severity": 3,
+   "why": "A national agency says patch internet-facing systems within 24 hours. Strong, simple hook.",
+   "when": "Nov 25",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/204004/hacking/switzerland-confirms-first-ai-agent-cyberattacks-on-local-organisations.html",
+     "tier": "outlet",
+     "read": "full page"
+    }
+   ],
+   "conf": 45,
+   "fakish": false
+  },
+  {
+   "id": "w49-11",
+   "key": "gt13-checkpoint-management-servers",
+   "title": "GT13 campaign, probably AI-assisted, hit 22 organisations via Check Point management servers",
+   "category": "AI",
+   "type": "incident",
+   "niche": 4,
+   "region": "Global",
+   "topic": "AI-driven attacks",
+   "severity": 2,
+   "why": "Old bugs, new speed. AI link is suspected; Check Point says the flaw and technique are not new.",
+   "when": "Nov 25",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/203946/hacking/gt13-ai-assisted-hackers-target-22-organizations-through-check-point-servers.html",
+     "tier": "outlet",
+     "read": "full page"
+    }
+   ],
+   "conf": 45,
+   "fakish": false
+  },
+  {
+   "id": "w49-12",
+   "key": "vmware-vmsa-2026-0011-vcenter",
+   "title": "Broadcom patches 23 VMware flaws; Chinese group tied to earlier vCenter bypass",
+   "category": "Cloud",
+   "type": "incident",
+   "niche": 3,
+   "region": "Global",
+   "topic": "Edge and VPN exploits",
+   "severity": 3,
+   "why": "Critical vCenter and ESX bugs. An earlier vCenter bypass was reportedly exploited since September.",
+   "when": "Nov 24",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/203931/security/vmware-patches-critical-vcenter-authentication-bypass-and-esx-flaws.html",
+     "tier": "outlet",
+     "read": "full page"
+    }
+   ],
+   "conf": 45,
+   "fakish": false
+  },
+  {
+   "id": "w49-13",
+   "key": "drupal-install-php-takeover-kev",
+   "title": "Drupal warns of exploited site-takeover flaw where install.php stays reachable",
+   "category": "Cyber",
+   "type": "incident",
+   "niche": 3,
+   "region": "Global",
+   "topic": "Web app exploits",
+   "severity": 3,
+   "why": "Follow-up to a patch that missed some setups. CISA added it to KEV.",
+   "when": "Nov 26-27",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/204085/security/drupal-warns-of-new-critical-flaw-exploited-in-the-wild.html",
+     "tier": "outlet",
+     "read": "full page"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
+     "tier": "outlet",
+     "read": "full page"
+    }
+   ],
+   "conf": 60,
+   "fakish": false
+  },
+  {
+   "id": "w49-14",
+   "key": "electrolux-boiler-russian-server",
+   "title": "Electrolux-branded smart boilers in Ukraine found connecting to Russian servers",
+   "category": "Cloud",
+   "type": "trend",
+   "niche": 5,
+   "region": "Global",
+   "topic": "IoT cloud privacy",
+   "why": "Where does your appliance phone home? Very visual niche story.",
+   "when": "Nov 25",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/203978/security/electrolux-smart-boilers-in-ukraine-connect-to-russian-servers-raising-privacy-concerns.html",
+     "tier": "outlet",
+     "read": "full page"
+    }
+   ],
+   "conf": 45,
+   "fakish": false
+  },
+  {
+   "id": "w49-15",
+   "key": "easyshell-rust-rat-loongarch",
+   "title": "EasyShell, a Rust remote-access implant, has a build for LoongArch Linux",
+   "category": "Cyber",
+   "type": "trend",
+   "niche": 5,
+   "region": "Global",
+   "topic": "Niche malware",
+   "why": "Malware following China's home-grown chip architecture. Deep niche; builds look like framework defaults.",
+   "when": "Nov 26",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/204067/malware/linux-easyshell-malwaremustdie-identifies-one-of-the-earliest-publicly-documented-rats-built-for-loongarch-linux.html",
+     "tier": "outlet",
+     "read": "full page"
+    }
+   ],
+   "conf": 45,
+   "fakish": false
+  },
+  {
+   "id": "w49-16",
+   "key": "microsoft-code-red-one-hour-recovery",
+   "title": "Microsoft declares 'Code Red' after a near day-long outage, aiming for one-hour recovery",
+   "category": "Cloud",
+   "type": "trend",
+   "niche": 2,
+   "region": "Global",
+   "topic": "Cloud outages",
+   "why": "Outage was Nov 12-13; the new goal is this week's news. Resilience explainer.",
+   "when": "Nov 27",
+   "sources": [
+    {
+     "name": "Analytics India Magazine",
+     "url": "https://analyticsindiamag.com/ai-features/microsoft-wants-to-fix-global-outages-in-an-hour-it-has-a-long-way-to-go",
+     "tier": "outlet",
+     "read": "full page"
+    }
+   ],
+   "conf": 45,
+   "fakish": false
+  },
+  {
+   "id": "w49-17",
+   "key": "zai-glm-5-4-looped-transformer",
+   "title": "Z.ai releases GLM-5.4, its first looped-transformer model",
+   "category": "AI",
+   "type": "release",
+   "niche": 4,
+   "region": "Global",
+   "topic": "Frontier model releases",
+   "why": "New architecture idea, open weights planned later. Read only in an aggregator summary.",
+   "when": "Nov 23",
+   "sources": [
+    {
+     "name": "dentro.de AI news",
+     "url": "https://dentro.de/ai/news/",
+     "tier": "weak",
+     "read": "aggregator entry"
+    }
+   ],
+   "conf": 30,
+   "fakish": false
+  }
+ ]
+}
