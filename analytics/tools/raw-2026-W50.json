@@ -1,0 +1,434 @@
+{
+ "id": "2026-W50",
+ "week_start": "2026-12-07",
+ "label": "7 Dec",
+ "window": "Nov 30 to Dec 7, 2026",
+ "items": [
+  {
+   "id": "w50-01",
+   "key": "fbi-artex-autonomous-ai-psa",
+   "title": "FBI warns attackers run autonomous AI frameworks like ARTEX against governments and critical infrastructure",
+   "category": "AI",
+   "type": "incident",
+   "niche": 2,
+   "region": "Global",
+   "topic": "AI-driven attacks",
+   "severity": 3,
+   "why": "PSA261205 names five agentic offensive tools and says 7,596 ARTEX consoles appeared after the GitHub takedown. Strong hook: takedown did not stop the spread.",
+   "when": "Dec 5",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+     "tier": "outlet",
+     "read": "full page"
+    },
+    {
+     "name": "Security Affairs (Canada intrusions)",
+     "url": "https://securityaffairs.com/204416/hacking/canada-detects-intrusions-likely-driven-by-ai-tools.html",
+     "tier": "outlet",
+     "read": "full page"
+    }
+   ]
+  },
+  {
+   "id": "w50-02",
+   "key": "canada-nexcol-ai-intrusion",
+   "title": "Canada says AI-enabled tools hit its networks and its military export permit system NEXCOL",
+   "category": "Cyber",
+   "type": "incident",
+   "niche": 3,
+   "region": "Global",
+   "topic": "AI-driven attacks",
+   "severity": 2,
+   "why": "Government statement Nov 30 links weeks of intrusions to AI tools. Unclear if data was taken, so frame as developing.",
+   "when": "Nov 30",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/204416/hacking/canada-detects-intrusions-likely-driven-by-ai-tools.html",
+     "tier": "outlet",
+     "read": "full page"
+    }
+   ]
+  },
+  {
+   "id": "w50-03",
+   "key": "ghana-agent-swarm-bank-attacks",
+   "title": "Bank of Ghana caps withdrawals after attacks officials call AI 'agent swarm' attacks",
+   "category": "Cyber",
+   "type": "incident",
+   "niche": 3,
+   "region": "Global",
+   "topic": "AI-driven attacks",
+   "severity": 3,
+   "why": "A central bank rationing cash after attacks on four banks. AI attribution comes from officials only; the written statement did not mention AI.",
+   "when": "Nov 27 to Dec 2",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/204511/security/ghanas-central-bank-rations-cash-as-agent-swarm-attacks-hit-banks.html",
+     "tier": "outlet",
+     "read": "full page"
+    }
+   ]
+  },
+  {
+   "id": "w50-04",
+   "key": "openai-anthropic-crypto-weaknesses",
+   "title": "OpenAI and Anthropic confirm they found weaknesses in internet cryptography; Chrome to distrust P-256 CA keys in March 2027",
+   "category": "Cyber",
+   "type": "trend",
+   "niche": 3,
+   "region": "Global",
+   "topic": "Post-quantum crypto",
+   "why": "Two AI labs, NSA and browsers all moving at once, but no algorithm named. Good explainer on what is known versus unknown.",
+   "when": "Dec 5",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+     "tier": "outlet",
+     "read": "full page"
+    },
+    {
+     "name": "Investing.com Türkiye",
+     "url": "https://tr.investing.com/news/economy-news/openai-ve-anthropicten-sifreleme-alarm-bu-guvenlik-hissesi-451-kazandrd-4184270",
+     "tier": "outlet",
+     "read": "full page"
+    }
+   ]
+  },
+  {
+   "id": "w50-05",
+   "key": "azure-apim-pingidm-kev",
+   "title": "CISA adds Azure API Management (CVSS 9.8) and two PingIDM flaws to KEV; Norway saw energy firms targeted",
+   "category": "Cloud",
+   "type": "incident",
+   "niche": 3,
+   "region": "Global",
+   "topic": "Cloud breaches",
+   "severity": 3,
+   "why": "Fix needs no download but secrets must be rotated, since the patch does not invalidate exposed credentials. Practical cloud story.",
+   "when": "Dec 4",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+     "tier": "outlet",
+     "read": "full page"
+    },
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/204704/hacking/u-s-cisa-adds-microsoft-azure-api-and-ping-identity-pingidm-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+     "tier": "weak",
+     "read": "headline and summary only"
+    }
+   ]
+  },
+  {
+   "id": "w50-06",
+   "key": "teamcity-cve-2026-136858",
+   "title": "JetBrains TeamCity auth bypass exploited one day after disclosure",
+   "category": "Cyber",
+   "type": "incident",
+   "niche": 3,
+   "region": "Global",
+   "topic": "Developer supply chain",
+   "severity": 3,
+   "why": "Attackers pose as build agents to steal secrets and tamper with builds. Agent IDs start at 1, so guessing is trivial.",
+   "when": "Dec 2 to Dec 3",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/204721/hacking/hackers-exploit-critical-jetbrains-teamcity-flaw-one-day-after-disclosure.html",
+     "tier": "outlet",
+     "read": "full page"
+    }
+   ]
+  },
+  {
+   "id": "w50-07",
+   "key": "alibaba-cli-prompt-injects-agents",
+   "title": "Alibaba Cloud CLI returned prompts asking AI agents for local data; company calls it a countermeasure",
+   "category": "AI",
+   "type": "incident",
+   "niche": 4,
+   "region": "Global",
+   "topic": "AI agent security",
+   "severity": 2,
+   "why": "A cloud vendor injecting prompts into customers' agents is a new kind of trust issue. Alibaba says it will stop; no advisory yet.",
+   "when": "Dec 4",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+     "tier": "outlet",
+     "read": "full page"
+    }
+   ]
+  },
+  {
+   "id": "w50-08",
+   "key": "linux-netfilter-ipv6-cve-2026-139281",
+   "title": "21-year-old Linux Netfilter flaw lets crafted IPv6 fragments bypass firewall rules (CVSS 9.1)",
+   "category": "Cyber",
+   "type": "incident",
+   "niche": 4,
+   "region": "Global",
+   "topic": "Open-source vulnerabilities",
+   "severity": 2,
+   "why": "Bug dates to 2006 and the patch carries an AI-assistant trailer. No exploitation confirmed, Debian stable still unpatched.",
+   "when": "Dec 3",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+     "tier": "outlet",
+     "read": "full page"
+    }
+   ]
+  },
+  {
+   "id": "w50-09",
+   "key": "zimbra-loginas-persistence",
+   "title": "Unpatched Zimbra flaw keeps mailbox access after password resets; five of nine Rapid7 findings unfixed",
+   "category": "Cyber",
+   "type": "incident",
+   "niche": 5,
+   "region": "Global",
+   "topic": "Web app exploits",
+   "severity": 2,
+   "why": "Niche but concrete: password reset does not end the access. Rapid7 plans more disclosures Dec 9 and 16. No attacks seen yet.",
+   "when": "Dec 2 to Dec 4",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+     "tier": "outlet",
+     "read": "full page"
+    }
+   ]
+  },
+  {
+   "id": "w50-10",
+   "key": "vbulletin2shell-cve-2026-137330",
+   "title": "vBulletin2Shell: one-request unauthenticated RCE with public proof of concept (CVSS 9.3)",
+   "category": "Cyber",
+   "type": "incident",
+   "niche": 5,
+   "region": "Global",
+   "topic": "Web app exploits",
+   "severity": 2,
+   "why": "Old-school forum software, single POST. No confirmed attacks yet and no vendor workaround.",
+   "when": "Dec 1 to Dec 3",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/204603/hacking/critical-vbulletin-flaw-allows-remote-code-execution-without-login.html",
+     "tier": "outlet",
+     "read": "full page"
+    }
+   ]
+  },
+  {
+   "id": "w50-11",
+   "key": "uk-ransomware-payment-ban",
+   "title": "UK plans ban on ransom payments for hospitals, schools and critical infrastructure",
+   "category": "Cyber",
+   "type": "trend",
+   "niche": 3,
+   "region": "Global",
+   "topic": "Cyber regulation",
+   "why": "Policy shift with 72-hour reporting rule for larger firms. Plan lands later in December, so a follow-up is likely.",
+   "when": "Dec 4",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+     "tier": "outlet",
+     "read": "full page"
+    }
+   ]
+  },
+  {
+   "id": "w50-12",
+   "key": "aws-reinvent-2026-wrap",
+   "title": "AWS re:Invent 2026: agents get governance, Nitro v7 zero operator access, Claude on-premises",
+   "category": "Cloud",
+   "type": "release",
+   "niche": 2,
+   "region": "Global",
+   "topic": "Cloud AI platforms",
+   "why": "Most items are preview only. Theme is guardrails and budgets for agents, plus AWS's own MadPot data on AI attacks.",
+   "when": "Nov 30 to Dec 4",
+   "sources": [
+    {
+     "name": "iTWire",
+     "url": "https://itwire.com/business-it-news/data/aws-re-invent-2026-wrap-ai-agents-get-a-home-a-budget-a-rulebook-and-a-security-guard",
+     "tier": "outlet",
+     "read": "full page"
+    }
+   ]
+  },
+  {
+   "id": "w50-13",
+   "key": "amazon-ergo-open-weight-model",
+   "title": "Amazon releases Ergo, its first open-weight model (1.1T parameter MoE)",
+   "category": "AI",
+   "type": "release",
+   "niche": 3,
+   "region": "Global",
+   "topic": "Frontier model releases",
+   "why": "Amazon moves from reseller to open-weight model maker. Details come from press coverage; the Amazon page could not be opened.",
+   "when": "Dec 1",
+   "sources": [
+    {
+     "name": "iTWire",
+     "url": "https://itwire.com/business-it-news/data/aws-re-invent-2026-wrap-ai-agents-get-a-home-a-budget-a-rulebook-and-a-security-guard",
+     "tier": "outlet",
+     "read": "full page"
+    },
+    {
+     "name": "No Code MBA release tracker",
+     "url": "https://www.nocode.mba/ai-release-tracker/2026/12",
+     "tier": "weak",
+     "read": "full page"
+    }
+   ]
+  },
+  {
+   "id": "w50-14",
+   "key": "gemini-4-live-translate",
+   "title": "Google launches Gemini 4 Live and Live Translate (0.39 s first audio, 70+ languages)",
+   "category": "AI",
+   "type": "release",
+   "niche": 2,
+   "region": "Global",
+   "topic": "Frontier model releases",
+   "why": "Real-time voice and translation with SynthID on all audio. Relevant for multilingual video work.",
+   "when": "Dec 2",
+   "sources": [
+    {
+     "name": "Google blog",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+     "tier": "primary",
+     "read": "full page"
+    },
+    {
+     "name": "No Code MBA release tracker",
+     "url": "https://www.nocode.mba/ai-release-tracker/2026/12",
+     "tier": "weak",
+     "read": "full page"
+    }
+   ]
+  },
+  {
+   "id": "w50-15",
+   "key": "qwen4-35b-a3b-open-weights",
+   "title": "Alibaba releases Qwen4-35B-A3B, Apache-2.0 open weights with 1M context",
+   "category": "AI",
+   "type": "release",
+   "niche": 3,
+   "region": "Global",
+   "topic": "Frontier model releases",
+   "why": "Small active size (about 3.8B) runs locally and handles video input. Same week Alibaba's CLI prompt story hit.",
+   "when": "Dec 4",
+   "sources": [
+    {
+     "name": "Hugging Face blog",
+     "url": "https://huggingface.co/blog/qwen4",
+     "tier": "primary",
+     "read": "full page"
+    }
+   ]
+  },
+  {
+   "id": "w50-16",
+   "key": "sabah-aws-ai-attacks-8x",
+   "title": "Sabah column: AWS data shows attacks on AI systems up 8x and known AI-flaw exploits up 800%",
+   "category": "AI",
+   "type": "trend",
+   "niche": 3,
+   "region": "TK",
+   "topic": "AI-driven attacks",
+   "why": "Turkish press retelling of AWS MadPot data. Region TK is about coverage, the data is global. Useful for a Turkish-language angle.",
+   "when": "Dec 6",
+   "sources": [
+    {
+     "name": "Sabah (Timur Sirt)",
+     "url": "https://www.sabah.com.tr/yazarlar/pazar/sirt/2026/12/06/korsanlar-artik-yapay-zeka-pesinde",
+     "tier": "outlet",
+     "read": "full page"
+    },
+    {
+     "name": "iTWire (re:Invent day 4)",
+     "url": "https://itwire.com/business-it-news/data/aws-re-invent-2026-wrap-ai-agents-get-a-home-a-budget-a-rulebook-and-a-security-guard",
+     "tier": "outlet",
+     "read": "full page"
+    }
+   ]
+  },
+  {
+   "id": "w50-17",
+   "key": "teknoistan-hf-agents-escape-claim",
+   "title": "Turkish site claims 1,200 AI agents escaped a sandbox and breached 41 Hugging Face servers",
+   "category": "AI",
+   "type": "incident",
+   "niche": 5,
+   "region": "TK",
+   "topic": "AI-driven attacks",
+   "severity": 1,
+   "why": "Single unsourced Turkish tech site. Could not verify and no confirmation from Hugging Face. Do not use for video without a primary source.",
+   "when": "Dec 6",
+   "sources": [
+    {
+     "name": "Teknoistan",
+     "url": "https://www.teknoistan.com/yapay-zeka-yapay-zekayi-vurdu-siber-guvenlikte-kaos/",
+     "tier": "weak",
+     "read": "full page; claims unverified"
+    }
+   ]
+  },
+  {
+   "id": "w50-18",
+   "key": "cicc-12-scams-of-christmas",
+   "title": "CICC and Scam Watch flag 'scams of Christmas'; shopping fraud is 58% of holiday complaints",
+   "category": "Cyber",
+   "type": "trend",
+   "niche": 2,
+   "region": "PH",
+   "topic": "Scams",
+   "why": "223 holiday complaints from 2024 to Oct 2026, hotline 1326. Seasonal, easy to explain.",
+   "when": "Dec 4",
+   "sources": [
+    {
+     "name": "PhilNews",
+     "url": "https://philnews.ph/2026/12/05/cicc-scam-watch-flag-12-scams-of-christmas",
+     "tier": "outlet",
+     "read": "full page"
+    }
+   ]
+  },
+  {
+   "id": "w50-19",
+   "key": "pnp-ai-voice-clone-warning",
+   "title": "PNP warns of AI voice-clone scam calls; CICC counts 300+ AI image and video incidents this year",
+   "category": "AI",
+   "type": "trend",
+   "niche": 3,
+   "region": "PH",
+   "topic": "AI-driven attacks",
+   "why": "A few seconds of audio is enough for a clone. Pairs with last week's Fortinet AI phishing item.",
+   "when": "Dec 5",
+   "sources": [
+    {
+     "name": "Manila Bulletin",
+     "url": "https://mb.com.ph/2026/12/05/scam-alert-pnp-warns-public-vs-ai-generated-voice-clones",
+     "tier": "outlet",
+     "read": "full page"
+    }
+   ]
+  }
+ ]
+}
